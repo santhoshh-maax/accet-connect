@@ -1,0 +1,215 @@
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Serif:wght@700&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family:'Libertinus Serif', cursive; 
+    min-height: 100vh;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+  
+}
+
+/* ✅ New wrapper for centering */
+.form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* ✅ Wrapper around form */
+.form-wrapper {
+    width: 100%;
+    max-width: 800px;
+    background-color: rgb(234, 32, 32);
+    padding: 20px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    border-radius: 10px;
+}
+
+/* Black text utility */
+.black-text {
+    color: black;
+    font-family: 'Libertinus Serif', cursive;
+}
+
+/* Label styling */
+label {
+    font-size: 25px;
+    text-align: center;
+    color: #0055aa;
+}
+
+/* Inputs */
+input, select, textarea, button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 15px;
+    font-size: 25px;
+    box-sizing: border-box;
+    background-color:aliceblue;
+    transition: all 0.3s ease-in-out;
+}
+input:focus, select:focus, textarea:focus {
+  border-color: rgba(0, 123, 255, 0.4);
+  box-shadow: 0 0 8px rgba(0, 123, 255, 0.4);
+  transform: scale(1.02);
+}
+textarea {
+    min-height: 150px;
+}
+
+button {
+    background-color: #003366;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 30px;
+}
+
+button:hover {
+    background-color: #0055aa;
+}
+
+/* Error message */
+.error {
+    color: red;
+    font-size: 20px;
+    text-align: center;
+}
+
+/* ✅ Toastify customizations */
+.Toastify__toast {
+  font-size: 18px;
+  border-radius: 10px;
+  padding: 12px 16px;
+  text-align: left;
+}
+
+.Toastify__toast-body {
+  display: flex;
+  align-items: center;
+}
+
+.Toastify__close-button {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+}
+
+/* ✅ Logo container */
+.logo-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  line-height: 0;
+}
+
+.logo {
+  width: 180px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* ✅ Responsive */
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .form-wrapper {
+        padding: 15px;
+        max-width: 600px;
+    }
+    input, select, textarea, button, label {
+        font-size: 22px;
+    }
+    .Toastify__toast {
+      font-size: 16px;
+      padding: 10px 14px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .form-wrapper {
+        padding: 15px;
+        max-width: 95%;
+        margin: 10px auto;
+    }
+    input, select, textarea, button, label {
+        font-size: 18px;
+    }
+    .success-message-center {
+        font-size: 1.2rem;
+        white-space: nowrap;
+    }
+    .Toastify__toast {
+      font-size: 14px;
+      padding: 8px 12px;
+    }
+    .logo {
+      width: 120px;
+    }
+}
+
+/* Tablet */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .logo {
+    width: 160px;
+  }
+}
+
+/* Desktop */
+@media (min-width: 1025px) {
+  .logo {
+    width: 200px;
+  }
+}
+/* Default Toastify Style (Desktop) */
+.Toastify__toast {
+  font-size: 1rem;
+  padding: 14px 20px;
+  min-width: 300px;
+  max-width: 400px;
+}
+
+/* Mobile (small devices) */
+@media (max-width: 480px) {
+  .Toastify__toast {
+    font-size: 0.8rem;
+    padding: 8px 12px;
+    min-width: 220px;
+    max-width: 260px;
+  }
+}
+
+/* Tablets (medium devices) */
+@media (min-width: 481px) and (max-width: 1024px) {
+  .Toastify__toast {
+    font-size: 0.9rem;
+    padding: 10px 16px;
+    min-width: 260px;
+    max-width: 320px;
+  }
+}
+
+/* Large Screens / Desktop */
+@media (min-width: 1025px) {
+  .Toastify__toast {
+    font-size: 1rem;
+    padding: 14px 20px;
+    min-width: 300px;
+    max-width: 400px;
+  }
+}
